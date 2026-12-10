@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1ea63310",
+    "name": "Partner Workout",
+    "desc": "Bring a friend and train in pairs.",
+    "start": "2026-12-13T12:00:00",
+    "minutes": 50,
+    "location": "Weights Floor",
+    "coach": "Jordan",
+    "capacity": 20,
+    "taken": 0,
+    "attendees": []
+  },
+  {
+    "id": "78c13ffe",
+    "name": "Sunrise HIIT",
+    "desc": "Fast, high-energy intervals to wake you up.",
+    "start": "2026-12-16T07:30:00",
+    "minutes": 40,
+    "location": "Rooftop Terrace",
+    "coach": "Marco",
+    "capacity": 25,
+    "taken": 11,
+    "attendees": []
+  },
+  {
+    "id": "5e66a025",
+    "name": "Park Boot Camp",
+    "desc": "Outdoor circuits with bodyweight and bands.",
+    "start": "2026-12-18T12:00:00",
+    "minutes": 55,
+    "location": "Rooftop Terrace",
+    "coach": "Alex",
+    "capacity": 15,
+    "taken": 4,
+    "attendees": []
+  },
+  {
+    "id": "009132f4",
+    "name": "Yoga Flow",
+    "desc": "Slow stretching and breathing for all levels.",
+    "start": "2026-12-20T07:00:00",
+    "minutes": 60,
+    "location": "Cycle Room",
+    "coach": "Lena",
+    "capacity": 8,
+    "taken": 4,
+    "attendees": []
+  },
+  {
+    "id": "94df1641",
+    "name": "Spin Challenge",
+    "desc": "Music-driven indoor cycling session.",
+    "start": "2026-12-24T12:00:00",
+    "minutes": 45,
+    "location": "Outdoor Park",
+    "coach": "Marco",
+    "capacity": 12,
+    "taken": 4,
+    "attendees": []
+  },
+  {
+    "id": "7c0337d4",
+    "name": "Core Blast",
+    "desc": "A focused abs and lower-back session.",
+    "start": "2026-12-24T19:30:00",
+    "minutes": 30,
+    "location": "Weights Floor",
+    "coach": "Sam",
+    "capacity": 12,
+    "taken": 6,
+    "attendees": []
+  }
+]
